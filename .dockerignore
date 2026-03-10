@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+.env.*
+.env.local
+*.local
+.git
+.claude
+.DS_Store
+Dockerfile
+.dockerignore
+docs
+coverage
+PROJECT.md
+CLAUDE.md
+*.docx
